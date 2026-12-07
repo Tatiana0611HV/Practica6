@@ -7,13 +7,13 @@ import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 
 import com.uma.example.springuma.model.Cuenta;
-import com.uma.example.springuma.model.CuentaService;
+import com.uma.example.springuma.model.InformeClinicoService;
 
 @Controller
-public class CuentaViewController {
+public class InformeClinicoViewController {
 
 	@Autowired
-    private CuentaService cuentaService;
+    private InformeClinicoService cuentaService;
 	
 	/*---Devuelve el formulario de index de cuentas---*/
 	@GetMapping("/")

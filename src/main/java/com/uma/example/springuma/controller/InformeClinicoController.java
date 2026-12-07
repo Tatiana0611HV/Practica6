@@ -10,15 +10,15 @@ import org.springframework.web.bind.annotation.PutMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.uma.example.springuma.model.Cuenta;
-import com.uma.example.springuma.model.CuentaService;
+import com.uma.example.springuma.model.InformeClinicoService;
 
 import jakarta.servlet.http.HttpServletResponse;
 
 @RestController
-public class CuentaController {
+public class InformeClinicoController {
     
     @Autowired
-    private CuentaService cuentaService;
+    private InformeClinicoService cuentaService;
     
     /*---Anade una nueva cuenta al sistema y vuelve a la pantalla de listar cuentas---*/
     /* Se pone consumes = "application/x-www-form-urlencoded" para que funcione con formularios HTML */

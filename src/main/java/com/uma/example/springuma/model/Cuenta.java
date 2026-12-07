@@ -55,13 +55,13 @@ public class Cuenta
     }
 
     @ManyToOne //(cascade = CascadeType.ALL)
-    private Persona titular;
+    private Paciente titular;
     
-    public Persona getTitular() {
+    public Paciente getTitular() {
         return titular;
     }
 
-    public void setTitular(Persona titular) {
+    public void setTitular(Paciente titular) {
         this.titular = titular;
     }
 }

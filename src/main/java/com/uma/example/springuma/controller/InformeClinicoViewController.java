@@ -11,17 +11,21 @@ import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.servlet.mvc.support.RedirectAttributes;
 
 import com.uma.example.springuma.model.Cuenta;
+<<<<<<< HEAD:src/main/java/com/uma/example/springuma/controller/InformeClinicoViewController.java
+import com.uma.example.springuma.model.InformeClinicoService;
+=======
 import com.uma.example.springuma.model.CuentaService;
 //import org.springframework.web.bind.annotation.RequestParam;
 // todo esto para la pag web con la que el usuario interactua devuelve en el templates las 4 url con el codigo q puse aqui el otro controller es para servir datos en formato JSON devuelve objetos o listas en JSON y codigos htpp como 404 not found y eso 
 
 // LOS IMPORTS QUE ESTAN COMENTADOS SALTAN NOTIFC PORQUE NO LOS USAMOS PERO LOS HE DEJADO POR SI ACASO
+>>>>>>> f20aee330f5f8f560572855563e00df211712f7a:src/main/java/com/uma/example/springuma/controller/CuentaViewController.java
 
 @Controller
-public class CuentaViewController {
+public class InformeClinicoViewController {
 
 	@Autowired
-    private CuentaService cuentaService;
+    private InformeClinicoService cuentaService;
 	
 	/*---Devuelve el formulario de index de cuentas---*/
 	//ESTO ES LO QUE HE AÑADIDO ES UNA INYECCION PORT CONSTRUCTOR ES MAS LIMPIO Y FACIL DE TESTEAR

@@ -13,11 +13,17 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.GetMapping;
 
 import com.uma.example.springuma.model.Cuenta;
-import com.uma.example.springuma.model.CuentaService;
+import com.uma.example.springuma.model.InformeClinicoService;
 
 import jakarta.servlet.http.HttpServletResponse;
 
 @RestController
+<<<<<<< HEAD:src/main/java/com/uma/example/springuma/controller/InformeClinicoController.java
+public class InformeClinicoController {
+    
+    @Autowired
+    private InformeClinicoService cuentaService;
+=======
 @RequestMapping("/api/cuentas")
 public class CuentaController {
     
@@ -34,6 +40,7 @@ public class CuentaController {
         return cuentaService.getAllCuentas();
     }
 
+>>>>>>> f20aee330f5f8f560572855563e00df211712f7a:src/main/java/com/uma/example/springuma/controller/CuentaController.java
     
     /*---Anade una nueva cuenta al sistema y vuelve a la pantalla de listar cuentas---*/
     /* Se pone consumes = "application/x-www-form-urlencoded" para que funcione con formularios HTML */
